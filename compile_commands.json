@@ -1,0 +1,27 @@
+[
+  {
+    "file": "src/main.c",
+    "arguments": [
+      "/usr/bin/gcc",
+      "-c",
+      "-Wall",
+      "-Werror",
+      "-Iinclude",
+      "-std=c99",
+      "-Wextra",
+      "-Wpedantic",
+      "-Wshadow",
+      "-Wformat=2",
+      "-g3",
+      "-Og",
+      "-fstack-protector-all",
+      "-fsanitize=address",
+      "-fsanitize=undefined",
+      "src/main.c",
+      "-o",
+      "build/obj/main.o"
+    ],
+    "directory": "/Users/francescomengarelli/code/francescomengarelli/rexc",
+    "output": "build/obj/main.o"
+  }
+]
